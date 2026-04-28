@@ -1,5 +1,15 @@
 <Solution>
   <Folder Name="/Material/">
+    <Project Path="Ex31/Ex31.csproj" Id="18efe80f-6347-4e29-bc5b-fbfa047a9c6b" />
+    <Project Path="Ex32/Ex32.csproj" Id="816ef03a-5222-4199-998d-64496f692ad8" />
+    <Project Path="Ex33/Ex33.csproj" Id="88c97961-bf52-45e2-8dee-255015090d6f" />
+    <Project Path="Ex34/Ex34.csproj" Id="4f20ee07-b945-448a-96ed-791255f4a8d7" />
+    <Project Path="Ex35/Ex35.csproj" Id="875edf9f-ebaa-42cd-a4c3-81ff9d05e774" />
+    <Project Path="Ex36/Ex36.csproj" Id="e9e1cf88-2e88-468b-99a1-ac940e4a3744" />
+    <Project Path="Ex37/Ex37.csproj" Id="869a501f-0371-44a6-a867-9a12874b3fff" />
+    <Project Path="Ex38/Ex38.csproj" Id="3d2712e8-1cd7-4c51-9f5b-4bdb3661be0d" />
+    <Project Path="Ex39/Ex39.csproj" Id="6f3c50b1-9900-4128-8a23-fa2ca88610b7" />
+    <Project Path="NotaDoAluno/NotaDoAluno.csproj" Id="8a2f997f-9ff2-407c-8b94-09c019ffaa43" />
     <Project Path="OlaMundo/OlaMundo.csproj" />
     <Project Path="SaidaDeValoresTabuada/SaidaDeValoresTabuada.csproj" Id="3318cafd-ac96-428d-ab16-1a6095b330a3" />
   </Folder>
